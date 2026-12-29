@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256">
+  <title>Vymzu</title>
+  <defs>
+    <linearGradient id="back" gradientUnits="userSpaceOnUse" x1="53" y1="101" x2="100" y2="182">
+      <stop stop-color="#78deff"/>
+      <stop offset=".34" stop-color="#2daaff"/>
+      <stop offset=".72" stop-color="#0571e2"/>
+      <stop offset="1" stop-color="#063f9b"/>
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="183" y1="43" x2="125" y2="210">
+      <stop stop-color="#b8f1ff"/>
+      <stop offset=".37" stop-color="#7adaff"/>
+      <stop offset=".76" stop-color="#42b6ff"/>
+      <stop offset=".9" stop-color="#2199fb"/>
+      <stop offset="1" stop-color="#066ce3"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="57" y1="180" x2="137" y2="144">
+      <stop stop-color="#57b8ff" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#70dcff" stop-opacity=".95"/>
+      <stop offset=".64" stop-color="#adf6ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#d4faff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="vymzu-mark">
+    <path fill="url(#back)" d="M59 174 33 113Q29 103 39 103H61C79 103 86 109 94 124L119 171Q79 211 59 174Z"/>
+    <path fill="url(#face)" d="M59 174C69 197 101 191 120 155L157 85C172 57 189 49 216 49H225Q228 49 226.5 52L159 185C151 201 142 207 126 207H109C80 207 68 195 59 174Z"/>
+    <path fill="url(#fold)" d="M59 174C69 197 101 191 120 155L138 121C117 167 102 190 78 190C69 190 62 185 59 174Z"/>
+  </g>
+</svg>
